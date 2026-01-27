@@ -1,6 +1,17 @@
-numpy==1.26.4
-pandas==2.2.0
-matplotlib==3.8.2
-seaborn==0.13.2
+# Core ML / DL
 tensorflow==2.15.0
-keras==2.15.0
+numpy==1.23.5
+scikit-learn==1.2.2
+xgboost==1.7.6
+
+# Data manipulation
+pandas==2.0.3
+
+# Image / computer vision
+opencv-python==4.8.1.78
+Pillow==9.5.0
+pathlib2==2.3.7  # optional, only if you need pathlib backport
+
+# Plotting / visualization
+matplotlib==3.7.3
+seaborn==0.12.2
