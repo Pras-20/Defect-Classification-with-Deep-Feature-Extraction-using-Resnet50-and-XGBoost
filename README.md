@@ -30,10 +30,7 @@ This project implements an automated system to detect defective products from im
 ### 4. Evaluation Metrics
 
 - **ROC-AUC:** Measures model ranking capability across thresholds
-- **Precision:** Fraction of predicted defects that are correct
-- **Recall:** Fraction of actual defects correctly identified
-- **F1-Score:** Harmonic mean of precision and recall
-- **Threshold Tuning:** Optimal decision threshold selected to maximize F1-score
+- **Auccracy:** Fraction of predicted defects that are correct
 
 ---
 
