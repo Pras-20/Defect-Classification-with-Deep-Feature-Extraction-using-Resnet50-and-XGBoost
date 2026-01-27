@@ -21,7 +21,7 @@ This project implements an automated system to detect defective products from im
 - Used **pretrained ResNet-50** (ImageNet weights) with **Global Average Pooling** to generate **2048-dimensional embeddings**
 - The CNN layers were **frozen** to prevent overfitting on the small dataset (~5,000 images)
 
-### 3. Classification with XGBoost / Random Forest
+### 3. Classification with XGBoost
 
 - Trained classifiers on the embeddings for **binary classification**
 - Optimized hyperparameters using **RandomizedSearchCV**
