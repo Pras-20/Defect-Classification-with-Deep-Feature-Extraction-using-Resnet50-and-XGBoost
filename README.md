@@ -1,4 +1,4 @@
-# Hybrid Deep Feature Extraction and Gradient Boosting for Product Defect Detection
+# Hybrid Feature Learning for Product Defect Classification
 
 ## Project Overview
 
